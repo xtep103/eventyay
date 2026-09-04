@@ -30,6 +30,8 @@ from sentry_sdk.integrations.asgi import SentryAsgiMiddleware
 
 from eventyay.features.live import routing as live
 
+import utils.transport
+import utils.session
 # Configure ASGI application with WebSocket and HTTP support
 application = ProtocolTypeRouter(
     {
